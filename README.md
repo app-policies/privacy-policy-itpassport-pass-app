@@ -13,7 +13,7 @@
 - **学習データ**：問題への回答履歴、正誤記録、苦手フラグ、連続学習日数、リワード広告による問題解放状況
 - **設定情報**：文字サイズ設定
 
-これらの情報はすべてお使いの端末内（ローカルデータベースおよび AsyncStorage）にのみ保存され、外部サーバーへ送信されることはありません。
+これらの学習データと設定情報は、お使いの端末内（ローカルデータベースおよび AsyncStorage）に保存されます。Firebase Analytics には、問題本文、選択肢本文、解説本文、自由入力、氏名、メールアドレスなどを送信しません。
 
 本アプリは、氏名、住所、電話番号、メールアドレス、位置情報、連絡先を取得しません。また、アプリ内で生成AIサービスを呼び出す機能はありません。
 
@@ -33,6 +33,19 @@ AdMobのプライバシーポリシー：[https://policies.google.com/privacy](h
 
 本アプリでは、パーソナライズ広告を無効化し、非パーソナライズ広告のみを配信する設定としています。
 
+#### Firebase Analytics（利用状況分析）
+
+本アプリでは、アプリの利用状況を把握し、学習体験や機能品質を改善するために、Google LLC が提供する Firebase Analytics を利用する場合があります。
+
+Firebase Analytics では、アプリの起動、学習モードの利用、分野ID、正誤、模試結果のスコア帯、課金画面の表示元など、アプリの利用状況に関するイベントを送信することがあります。
+
+Firebase Analytics には、問題本文、選択肢本文、解説本文、自由入力、氏名、メールアドレス、個別相談内容、Apple の決済識別子の生値、広告IDを送信しません。
+
+Firebase Analytics により収集される情報は、Google のプライバシーポリシーおよび Firebase の規約に従って取り扱われます。
+
+- Google プライバシーポリシー: [https://policies.google.com/privacy](https://policies.google.com/privacy)
+- Firebase におけるプライバシーとセキュリティ: [https://firebase.google.com/support/privacy](https://firebase.google.com/support/privacy)
+
 #### RevenueCat（課金管理）
 
 アプリ内課金の管理にRevenueCatを利用しています。RevenueCatは購入状況の管理のために匿名のユーザーIDと購入履歴を処理します。
@@ -51,6 +64,7 @@ RevenueCatのプライバシーポリシー：[https://www.revenuecat.com/privac
 - アプリ設定の保持
 - 広告の配信（無料ユーザーのみ）
 - アプリ内課金の管理
+- 利用状況の分析、学習体験や機能品質の改善
 
 ---
 
@@ -86,4 +100,4 @@ RevenueCatのプライバシーポリシー：[https://www.revenuecat.com/privac
 
 ---
 
-*最終更新日：2026年6月7日*
+*最終更新日：2026年6月20日*
